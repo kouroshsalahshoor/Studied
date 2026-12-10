@@ -62,7 +62,7 @@ A list of the best Material I found on the web
   - [part 2](https://www.bilibili.com/video/BV1jSGMzNEx2/?spm_id_from=333.337.search-card.all.click&vd_source=396d99df17169e23716a53b0fa85b893)
 
 ## Frederick Asante
-- [Build Zoom Cloned with .NET 9 Blazor & Web API](https://www.youtube.com/watch?v=G_MoBGjRhhg&list=PL285LgYq_FoKzZoN5WdyxsNOQkMf63Jwl)
+- [Build Zoom Cloned with .NET 9 Blazor & Web API](https://www.youtube.com/watch?v=RTjSXa-RnnY&list=PL285LgYq_FoKzZoN5WdyxsNOQkMf63Jwl&index=7)
   
 ## [Erik Dahl](https://www.pluralsight.com/authors/erik-dahl)
 
