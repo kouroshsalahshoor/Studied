@@ -52,7 +52,7 @@ A list of the best Material I found on the web
   - [part 2](https://www.bilibili.com/video/BV1uoTNzNEma/?spm_id_from=333.337.search-card.all.click&vd_source=396d99df17169e23716a53b0fa85b893)
   - [part 3](https://www.bilibili.com/video/BV14ATKzcEMq/?spm_id_from=333.337.search-card.all.click&vd_source=396d99df17169e23716a53b0fa85b893)
 
-# [Felipe Gavilan](https://www.udemy.com/user/felipegaviln/)
+# [Felipe Gavilan](https://www.udemy.com/courses/search/?q=felipe+gavilan&src=sac&kw=felipe+gavilan&sort=newest&lang=en)
 - [Artificial Intelligence and Agents in .NET](https://www.bilibili.com/video/BV1Z1G46zENt?spm_id_from=333.788.player.switch&vd_source=396d99df17169e23716a53b0fa85b893&p=10)
 - [Udemy Programming in Blazor – ASP.NET Core 5](https://p30download.ir/fa/entry/97142/udemy-programming-in-blazor-aspnet-core-5)
 - [Udemy Programming in Blazor ASP.NET Core 3.1](https://p30download.ir/fa/entry/90990/udemy-programming-in-blazor-aspnet-core-31)
