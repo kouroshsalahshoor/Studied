@@ -24,7 +24,7 @@ A list of the best Material I found on the web
   - [part 3](https://www.bilibili.com/video/BV1pWNezYE1X/?spm_id_from=333.337.search-card.all.click&vd_source=396d99df17169e23716a53b0fa85b893)
   - [part 4](https://www.bilibili.com/video/BV1PAMgz6Ep1/?spm_id_from=333.337.search-card.all.click&vd_source=396d99df17169e23716a53b0fa85b893)
 
-# AI  
+## AI  
 
 - [Agentic Coding with Claude Code: Spec-Driven Microservices](https://sanet.st/video-courses/developer/5825266-agentic-coding-claude-code-spec-driven-microservices)
 - [Udemy - Agentic Coding with GitHub Copilot: Skills, Agents and MCP](https://www.bilibili.com/video/BV1HF8K6aENh/?spm_id_from=333.337.search-card.all.click&vd_source=396d99df17169e23716a53b0fa85b893)
@@ -36,10 +36,26 @@ A list of the best Material I found on the web
 
 - [Udemy - .NET Aspire and GenAI for Developing Distributed Architectures](https://www.bilibili.com/video/BV1FotszbEpv/?spm_id_from=333.337.search-card.all.click&vd_source=396d99df17169e23716a53b0fa85b893) | [github](https://github.com/mehmetozkaya/eshop-distributed)
 
-### GRPC
+## GRPC
 - [Using gRPC in Microservices Communication](https://www.bilibili.com/video/BV1yA4m1P7dJ/?spm_id_from=333.337.search-card.all.click&vd_source=396d99df17169e23716a53b0fa85b893)
 
 - https://mehmetozkaya.medium.com/
+
+# [Felipe Gavilan](https://www.udemy.com/courses/search/?q=felipe+gavilan&src=sac&kw=felipe+gavilan&sort=newest&lang=en)
+- [Udemy - Learn Git, GitHub and GitHub Actions](https://www.bilibili.com/video/BV1MJkQYgExD/?spm_id_from=333.337.search-card.all.click&vd_source=396d99df17169e23716a53b0fa85b893)
+  - [part 2](https://www.bilibili.com/video/BV1MJkQYgE89/?spm_id_from=333.788.videopod.episodes&vd_source=396d99df17169e23716a53b0fa85b893)
+
+- [Udemy - Developing .NET Applications in Azure](https://www.bilibili.com/video/BV1shzeBqERA/?spm_id_from=333.337.search-card.all.click&vd_source=396d99df17169e23716a53b0fa85b893)
+- [Clean Architecture of ASP.NET Core](https://www.bilibili.com/video/BV1W4fJBkEsn/?spm_id_from=333.337.search-card.all.click&vd_source=396d99df17169e23716a53b0fa85b893)
+
+- [Artificial Intelligence and Agents in .NET](https://www.bilibili.com/video/BV1Z1G46zENt?spm_id_from=333.788.player.switch&vd_source=396d99df17169e23716a53b0fa85b893&p=10)
+- [Udemy Programming in Blazor – ASP.NET Core 5](https://p30download.ir/fa/entry/97142/udemy-programming-in-blazor-aspnet-core-5)
+- [Udemy Programming in Blazor ASP.NET Core 3.1](https://p30download.ir/fa/entry/90990/udemy-programming-in-blazor-aspnet-core-31)
+
+- [Udemy - Building Applications with React 19 and ASP.NET Core 9](https://www.bilibili.com/video/BV1pqGMzVEsv/?spm_id_from=333.337.search-card.all.click&vd_source=396d99df17169e23716a53b0fa85b893)
+  - [part 2](https://www.bilibili.com/video/BV1jSGMzNEx2/?spm_id_from=333.337.search-card.all.click&vd_source=396d99df17169e23716a53b0fa85b893)
+
+
 # Docker Kubernetes
 - [part 1](https://www.bilibili.com/video/BV1eq4y1B7ui/?spm_id_from=333.337.search-card.all.click&vd_source=396d99df17169e23716a53b0fa85b893)
 - [part 2](https://www.bilibili.com/video/BV1YP4y1V7Zu/?spm_id_from=333.337.search-card.all.click&vd_source=396d99df17169e23716a53b0fa85b893)
@@ -55,16 +71,6 @@ A list of the best Material I found on the web
   - [part 2](https://www.bilibili.com/video/BV1uoTNzNEma/?spm_id_from=333.337.search-card.all.click&vd_source=396d99df17169e23716a53b0fa85b893)
   - [part 3](https://www.bilibili.com/video/BV14ATKzcEMq/?spm_id_from=333.337.search-card.all.click&vd_source=396d99df17169e23716a53b0fa85b893)
 
-# [Felipe Gavilan](https://www.udemy.com/courses/search/?q=felipe+gavilan&src=sac&kw=felipe+gavilan&sort=newest&lang=en)
-- [Artificial Intelligence and Agents in .NET](https://www.bilibili.com/video/BV1Z1G46zENt?spm_id_from=333.788.player.switch&vd_source=396d99df17169e23716a53b0fa85b893&p=10)
-- [Udemy Programming in Blazor – ASP.NET Core 5](https://p30download.ir/fa/entry/97142/udemy-programming-in-blazor-aspnet-core-5)
-- [Udemy Programming in Blazor ASP.NET Core 3.1](https://p30download.ir/fa/entry/90990/udemy-programming-in-blazor-aspnet-core-31)
-- [Udemy - Learn Git, GitHub and GitHub Actions](https://www.bilibili.com/video/BV1MJkQYgExD/?spm_id_from=333.337.search-card.all.click&vd_source=396d99df17169e23716a53b0fa85b893)
-  - [part 2](https://www.bilibili.com/video/BV1MJkQYgE89/?spm_id_from=333.788.videopod.episodes&vd_source=396d99df17169e23716a53b0fa85b893)
-- [Udemy - Developing .NET Applications in Azure](https://www.bilibili.com/video/BV1shzeBqERA/?spm_id_from=333.337.search-card.all.click&vd_source=396d99df17169e23716a53b0fa85b893)
-- [Clean Architecture of ASP.NET Core](https://www.bilibili.com/video/BV1W4fJBkEsn/?spm_id_from=333.337.search-card.all.click&vd_source=396d99df17169e23716a53b0fa85b893)
-- [Udemy - Building Applications with React 19 and ASP.NET Core 9](https://www.bilibili.com/video/BV1pqGMzVEsv/?spm_id_from=333.337.search-card.all.click&vd_source=396d99df17169e23716a53b0fa85b893)
-  - [part 2](https://www.bilibili.com/video/BV1jSGMzNEx2/?spm_id_from=333.337.search-card.all.click&vd_source=396d99df17169e23716a53b0fa85b893)
 
 ## Frederick Asante
 - [Build Zoom Cloned with .NET 9 Blazor & Web API](https://www.youtube.com/watch?v=RTjSXa-RnnY&list=PL285LgYq_FoKzZoN5WdyxsNOQkMf63Jwl&index=7)
