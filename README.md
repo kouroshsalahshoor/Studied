@@ -9,7 +9,7 @@ A list of the best Material I found on the web
   - [part4](https://www.bilibili.com/video/BV1YgMVzaEzc/?spm_id_from=333.337.search-card.all.click&vd_source=396d99df17169e23716a53b0fa85b893)
 
 - [.NET Aspire and GenAI for Developing Distributed Architectures](https://www.bilibili.com/video/BV1FotszbEpv/?spm_id_from=333.337.search-card.all.click&vd_source=396d99df17169e23716a53b0fa85b893)
-
+  - [7 -Adding .NET Aspire to Existing .NET Applications](https://www.bilibili.com/video/BV1FotszbEpv/?spm_id_from=333.788.player.switch&vd_source=396d99df17169e23716a53b0fa85b893&p=18)
 
 - [Udemy - Design Microservices Architecture with Patterns & Principles](https://www.bilibili.com/video/BV1JpbcztE7h/?spm_id_from=333.337.search-card.all.click)
   - [part 2](https://www.bilibili.com/video/BV1wSZsYfELg/?spm_id_from=333.337.search-card.all.click)
